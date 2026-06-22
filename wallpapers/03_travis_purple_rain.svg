@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="1170" height="2532">
+  <defs>
+    <!-- Deep astroworld bg -->
+    <linearGradient id="bg3" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" style="stop-color:#05000F"/>
+      <stop offset="30%" style="stop-color:#0D0028"/>
+      <stop offset="65%" style="stop-color:#1A0010"/>
+      <stop offset="100%" style="stop-color:#0D0000"/>
+    </linearGradient>
+
+    <!-- Center nebula -->
+    <radialGradient id="nebula" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" style="stop-color:#3D006B;stop-opacity:0.7"/>
+      <stop offset="40%" style="stop-color:#6600AA;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#330055;stop-opacity:0"/>
+    </radialGradient>
+
+    <!-- Pink nebula -->
+    <radialGradient id="nebula2" cx="30%" cy="60%" r="40%">
+      <stop offset="0%" style="stop-color:#AA0066;stop-opacity:0.45"/>
+      <stop offset="100%" style="stop-color:#AA0066;stop-opacity:0"/>
+    </radialGradient>
+
+    <!-- Warm orange nebula -->
+    <radialGradient id="nebula3" cx="75%" cy="35%" r="35%">
+      <stop offset="0%" style="stop-color:#CC3300;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#CC3300;stop-opacity:0"/>
+    </radialGradient>
+
+    <!-- Galaxy core -->
+    <radialGradient id="galaxyCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.9"/>
+      <stop offset="15%" style="stop-color:#FF99FF;stop-opacity:0.7"/>
+      <stop offset="40%" style="stop-color:#AA00FF;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#AA00FF;stop-opacity:0"/>
+    </radialGradient>
+
+    <filter id="bigGlow">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="medGlow">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="smallGlow">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="textBloom">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="390" height="844" fill="url(#bg3)"/>
+  <rect width="390" height="844" fill="url(#nebula)"/>
+  <rect width="390" height="844" fill="url(#nebula2)"/>
+  <rect width="390" height="844" fill="url(#nebula3)"/>
+
+  <!-- ── DEEP STARS (background layer) ── -->
+  <g opacity="0.4">
+    <circle cx="22" cy="44" r="0.6" fill="#FFFFFF"/>
+    <circle cx="58" cy="78" r="0.5" fill="#FFCCFF"/>
+    <circle cx="112" cy="22" r="0.7" fill="#FFFFFF"/>
+    <circle cx="167" cy="66" r="0.5" fill="#FFB8FF"/>
+    <circle cx="205" cy="33" r="0.6" fill="#FFFFFF"/>
+    <circle cx="248" cy="88" r="0.5" fill="#FFFFFF"/>
+    <circle cx="289" cy="15" r="0.7" fill="#FFCCFF"/>
+    <circle cx="342" cy="60" r="0.6" fill="#FFFFFF"/>
+    <circle cx="378" cy="95" r="0.5" fill="#FFB8FF"/>
+    <circle cx="35" cy="155" r="0.5" fill="#FFFFFF"/>
+    <circle cx="88" cy="188" r="0.6" fill="#FFFFFF"/>
+    <circle cx="145" cy="140" r="0.5" fill="#FFCCFF"/>
+    <circle cx="232" cy="165" r="0.6" fill="#FFFFFF"/>
+    <circle cx="305" cy="145" r="0.5" fill="#FFFFFF"/>
+    <circle cx="365" cy="175" r="0.6" fill="#FFB8FF"/>
+    <circle cx="12" cy="230" r="0.5" fill="#FFFFFF"/>
+    <circle cx="75" cy="268" r="0.6" fill="#FFFFFF"/>
+    <circle cx="130" cy="245" r="0.5" fill="#FFCCFF"/>
+    <circle cx="200" cy="280" r="0.6" fill="#FFFFFF"/>
+    <circle cx="268" cy="255" r="0.5" fill="#FFFFFF"/>
+    <circle cx="330" cy="290" r="0.6" fill="#FFB8FF"/>
+    <circle cx="380" cy="235" r="0.5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- ── BRIGHT STARS ── -->
+  <g filter="url(#smallGlow)">
+    <circle cx="55" cy="55" r="1.8" fill="#FFFFFF" opacity="0.95"/>
+    <circle cx="325" cy="40" r="2.0" fill="#FFCCFF" opacity="0.9"/>
+    <circle cx="168" cy="110" r="1.5" fill="#FF99FF" opacity="0.85"/>
+    <circle cx="280" cy="130" r="1.8" fill="#FFFFFF" opacity="0.88"/>
+    <circle cx="42" cy="190" r="1.4" fill="#FFB8FF" opacity="0.8"/>
+    <circle cx="358" cy="170" r="1.6" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="100" cy="300" r="1.3" fill="#FFCCFF" opacity="0.75"/>
+    <circle cx="350" cy="320" r="1.5" fill="#FFFFFF" opacity="0.7"/>
+
+    <!-- Cross-star sparkles -->
+    <g transform="translate(55,55)">
+      <line x1="-6" y1="0" x2="6" y2="0" stroke="#FFFFFF" stroke-width="0.7" opacity="0.5"/>
+      <line x1="0" y1="-6" x2="0" y2="6" stroke="#FFFFFF" stroke-width="0.7" opacity="0.5"/>
+    </g>
+    <g transform="translate(325,40)">
+      <line x1="-7" y1="0" x2="7" y2="0" stroke="#FFCCFF" stroke-width="0.8" opacity="0.55"/>
+      <line x1="0" y1="-7" x2="0" y2="7" stroke="#FFCCFF" stroke-width="0.8" opacity="0.55"/>
+    </g>
+    <g transform="translate(168,110)">
+      <line x1="-5" y1="0" x2="5" y2="0" stroke="#FF99FF" stroke-width="0.6" opacity="0.5"/>
+      <line x1="0" y1="-5" x2="0" y2="5" stroke="#FF99FF" stroke-width="0.6" opacity="0.5"/>
+    </g>
+  </g>
+
+  <!-- ── GALAXY CENTER ── -->
+  <circle cx="195" cy="380" r="160" fill="url(#galaxyCore)" opacity="0.15"/>
+  <circle cx="195" cy="380" r="80" fill="url(#galaxyCore)" opacity="0.25"/>
+  <circle cx="195" cy="380" r="35" fill="url(#galaxyCore)" opacity="0.4"/>
+
+  <!-- Spiral arm suggestion - left -->
+  <path d="M195,380 Q120,340 80,280 Q60,240 90,200"
+        fill="none" stroke="#AA00FF" stroke-width="12" opacity="0.08"/>
+  <path d="M195,380 Q120,340 80,280 Q60,240 90,200"
+        fill="none" stroke="#FF00CC" stroke-width="4" opacity="0.12"/>
+  <!-- Spiral arm - right -->
+  <path d="M195,380 Q270,420 310,480 Q330,520 300,560"
+        fill="none" stroke="#AA00FF" stroke-width="12" opacity="0.08"/>
+  <path d="M195,380 Q270,420 310,480 Q330,520 300,560"
+        fill="none" stroke="#CC0066" stroke-width="4" opacity="0.1"/>
+  <!-- Spiral arm - top -->
+  <path d="M195,380 Q230,300 290,260 Q330,230 355,250"
+        fill="none" stroke="#FF6600" stroke-width="8" opacity="0.08"/>
+  <!-- Spiral arm - bottom-left -->
+  <path d="M195,380 Q150,460 100,490 Q70,510 65,550"
+        fill="none" stroke="#6600AA" stroke-width="8" opacity="0.1"/>
+
+  <!-- ── FLOATING PARTICLES ── -->
+  <g filter="url(#smallGlow)">
+    <circle cx="140" cy="320" r="2.5" fill="#FF00CC" opacity="0.7"/>
+    <circle cx="255" cy="295" r="2" fill="#AA00FF" opacity="0.65"/>
+    <circle cx="310" cy="355" r="1.8" fill="#FF6600" opacity="0.6"/>
+    <circle cx="110" cy="410" r="2.2" fill="#CC0066" opacity="0.65"/>
+    <circle cx="270" cy="445" r="1.9" fill="#7700FF" opacity="0.6"/>
+    <circle cx="155" cy="460" r="1.5" fill="#FF00AA" opacity="0.55"/>
+    <circle cx="330" cy="410" r="1.6" fill="#FF6600" opacity="0.5"/>
+    <circle cx="80" cy="360" r="1.4" fill="#AA00FF" opacity="0.55"/>
+  </g>
+
+  <!-- ── LOGO / MAIN TEXT ── -->
+  <!-- Outer glow layer -->
+  <g filter="url(#bigGlow)" opacity="0.6">
+    <text x="195" y="590" font-family="'Arial Black','Impact',sans-serif"
+          font-size="64" font-weight="900" fill="#FF0099"
+          text-anchor="middle" letter-spacing="4">JACK</text>
+  </g>
+  <!-- Main text -->
+  <g filter="url(#medGlow)">
+    <text x="195" y="535" font-family="'Arial Black','Impact',sans-serif"
+          font-size="30" font-weight="900" fill="#CC00FF"
+          text-anchor="middle" letter-spacing="18" opacity="0.9">TRAVIS</text>
+    <text x="195" y="590" font-family="'Arial Black','Impact',sans-serif"
+          font-size="64" font-weight="900" fill="#FF0099"
+          text-anchor="middle" letter-spacing="4" opacity="0.95">JACK</text>
+    <text x="195" y="625" font-family="'Arial Black','Impact',sans-serif"
+          font-size="16" font-weight="700" fill="#FF6600"
+          text-anchor="middle" letter-spacing="22" opacity="0.8">SYSTEM</text>
+  </g>
+
+  <!-- Divider lines -->
+  <line x1="60" y1="543" x2="130" y2="543" stroke="#CC00FF" stroke-width="0.7"
+        opacity="0.6" filter="url(#smallGlow)"/>
+  <line x1="260" y1="543" x2="330" y2="543" stroke="#CC00FF" stroke-width="0.7"
+        opacity="0.6" filter="url(#smallGlow)"/>
+  <line x1="50" y1="633" x2="340" y2="633" stroke="#FF6600" stroke-width="0.5"
+        opacity="0.4" filter="url(#smallGlow)"/>
+
+  <!-- ── BOTTOM GLOW HORIZON ── -->
+  <ellipse cx="195" cy="844" rx="220" ry="90"
+           fill="#AA00FF" opacity="0.12" filter="url(#bigGlow)"/>
+  <ellipse cx="195" cy="844" rx="120" ry="45"
+           fill="#FF0099" opacity="0.18"/>
+
+  <!-- Date/version -->
+  <text x="195" y="820" font-family="'Courier New', monospace" font-size="7.5"
+        fill="#CC00FF" text-anchor="middle" opacity="0.4" letter-spacing="2">
+    SYSTEM v26.06  |  ASTROWORLD.CORE
+  </text>
+</svg>
