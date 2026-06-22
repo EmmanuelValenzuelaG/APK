@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="1170" height="2532">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000810"/>
+      <stop offset="50%" style="stop-color:#00060F"/>
+      <stop offset="100%" style="stop-color:#040014"/>
+    </linearGradient>
+
+    <radialGradient id="centerPulse" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" style="stop-color:#001A00;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#000810;stop-opacity:0"/>
+    </radialGradient>
+
+    <radialGradient id="glowDot" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#00FF88"/>
+      <stop offset="100%" style="stop-color:#00FF88;stop-opacity:0"/>
+    </radialGradient>
+
+    <filter id="scanlineBlur">
+      <feGaussianBlur stdDeviation="0.3"/>
+    </filter>
+
+    <filter id="greenGlow">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="cyanGlow">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="purpleBloom">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="1.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <pattern id="hexGrid" x="0" y="0" width="40" height="46.2" patternUnits="userSpaceOnUse">
+      <polygon points="20,0 40,11.5 40,34.6 20,46.2 0,34.6 0,11.5"
+               fill="none" stroke="#003322" stroke-width="0.5" opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="390" height="844" fill="url(#bg2)"/>
+  <rect width="390" height="844" fill="url(#centerPulse)"/>
+
+  <!-- Hex grid overlay -->
+  <rect width="390" height="844" fill="url(#hexGrid)" opacity="0.45"/>
+
+  <!-- Scanlines -->
+  <g opacity="0.06">
+    <rect x="0" y="0" width="390" height="844" fill="none"
+          stroke="#00FF88" stroke-width="0.5"
+          style="stroke-dasharray:1,2"/>
+  </g>
+
+  <!-- ── MATRIX RAIN COLUMNS ── -->
+  <g font-family="'Courier New', monospace" font-size="9" fill="#00FF88" opacity="0.18">
+    <!-- Column 1 -->
+    <text x="10" y="40">1</text><text x="10" y="52">0</text><text x="10" y="64">1</text>
+    <text x="10" y="76">A</text><text x="10" y="88">3</text><text x="10" y="100">F</text>
+    <text x="10" y="112">7</text><text x="10" y="124">C</text><text x="10" y="136">2</text>
+    <!-- Column 2 -->
+    <text x="28" y="60">F</text><text x="28" y="72">F</text><text x="28" y="84">0</text>
+    <text x="28" y="96">0</text><text x="28" y="108">1</text><text x="28" y="120">D</text>
+    <!-- Column 3 -->
+    <text x="46" y="20">8</text><text x="46" y="32">B</text><text x="46" y="44">E</text>
+    <text x="46" y="56">9</text><text x="46" y="68">4</text><text x="46" y="80">A</text>
+    <text x="46" y="92">2</text>
+  </g>
+  <!-- Bright head drops -->
+  <g font-family="'Courier New', monospace" font-size="9" fill="#AAFFCC" filter="url(#greenGlow)">
+    <text x="10" y="148" opacity="0.8">E</text>
+    <text x="28" y="136" opacity="0.7">B</text>
+    <text x="46" y="108" opacity="0.75">3</text>
+  </g>
+
+  <!-- ── CENTRAL RING SYSTEM ── -->
+  <!-- Outer ring -->
+  <circle cx="195" cy="422" r="145" fill="none" stroke="#00FF88"
+          stroke-width="0.6" opacity="0.2" stroke-dasharray="4 8"/>
+  <!-- Mid ring -->
+  <circle cx="195" cy="422" r="108" fill="none" stroke="#00CCFF"
+          stroke-width="0.5" opacity="0.3" stroke-dasharray="2 5"/>
+  <!-- Inner ring solid -->
+  <circle cx="195" cy="422" r="72" fill="none" stroke="#00FF88"
+          stroke-width="1" opacity="0.5" filter="url(#cyanGlow)"/>
+  <!-- Innermost -->
+  <circle cx="195" cy="422" r="38" fill="none" stroke="#AA00FF"
+          stroke-width="1.2" opacity="0.6" filter="url(#purpleBloom)"/>
+
+  <!-- Ring tick marks -->
+  <g stroke="#00FF88" stroke-width="0.8" opacity="0.5">
+    <line x1="195" y1="277" x2="195" y2="265" filter="url(#softGlow)"/>
+    <line x1="195" y1="567" x2="195" y2="555" filter="url(#softGlow)"/>
+    <line x1="50" y1="422" x2="62" y2="422" filter="url(#softGlow)"/>
+    <line x1="340" y1="422" x2="328" y2="422" filter="url(#softGlow)"/>
+    <!-- 45 degree ticks -->
+    <line x1="93" y1="320" x2="101" y2="328" filter="url(#softGlow)"/>
+    <line x1="297" y1="320" x2="289" y2="328" filter="url(#softGlow)"/>
+    <line x1="93" y1="524" x2="101" y2="516" filter="url(#softGlow)"/>
+    <line x1="297" y1="524" x2="289" y2="516" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- Outer ring orbit dot -->
+  <circle cx="307" cy="313" r="4" fill="#00FF88" opacity="0.7" filter="url(#greenGlow)"/>
+  <circle cx="83" cy="531" r="3" fill="#AA00FF" opacity="0.6" filter="url(#purpleBloom)"/>
+  <circle cx="195" cy="277" r="3.5" fill="#00CCFF" opacity="0.7" filter="url(#cyanGlow)"/>
+
+  <!-- ── CENTER ICON: LOCK / SKULL / TECH ── -->
+  <!-- Core glow -->
+  <circle cx="195" cy="422" r="32" fill="#001A00" opacity="0.8"/>
+  <circle cx="195" cy="422" r="28" fill="none" stroke="#00FF88" stroke-width="2"
+          opacity="0.9" filter="url(#greenGlow)"/>
+
+  <!-- Terminal cursor blink symbol -->
+  <g filter="url(#greenGlow)" opacity="0.95">
+    <!-- > prompt -->
+    <text x="175" y="428" font-family="'Courier New', monospace"
+          font-size="22" font-weight="bold" fill="#00FF88">&#x276F;</text>
+    <!-- underscore cursor -->
+    <rect x="195" y="428" width="12" height="3" fill="#00FF88" opacity="0.9"/>
+  </g>
+
+  <!-- ── CORNER DATA PANELS ── -->
+  <!-- Top-left HUD box -->
+  <g filter="url(#cyanGlow)" opacity="0.65">
+    <rect x="14" y="160" width="100" height="55" rx="4"
+          fill="#00061A" stroke="#00CCFF" stroke-width="0.7" opacity="0.9"/>
+    <text x="20" y="176" font-family="'Courier New', monospace" font-size="7.5" fill="#00CCFF">CPU</text>
+    <text x="20" y="187" font-family="'Courier New', monospace" font-size="7" fill="#00FF88">████████░░ 82%</text>
+    <text x="20" y="199" font-family="'Courier New', monospace" font-size="7.5" fill="#00CCFF">RAM</text>
+    <text x="20" y="210" font-family="'Courier New', monospace" font-size="7" fill="#00FF88">██████░░░░ 64%</text>
+  </g>
+
+  <!-- Top-right HUD box -->
+  <g filter="url(#cyanGlow)" opacity="0.65">
+    <rect x="276" y="160" width="100" height="55" rx="4"
+          fill="#00061A" stroke="#AA00FF" stroke-width="0.7" opacity="0.9"/>
+    <text x="282" y="176" font-family="'Courier New', monospace" font-size="7.5" fill="#AA00FF">NET_IN</text>
+    <text x="282" y="187" font-family="'Courier New', monospace" font-size="7" fill="#00CCFF">1.4 GB/s ↑</text>
+    <text x="282" y="199" font-family="'Courier New', monospace" font-size="7.5" fill="#AA00FF">PING</text>
+    <text x="282" y="210" font-family="'Courier New', monospace" font-size="7" fill="#00FF88">3ms  SECURE</text>
+  </g>
+
+  <!-- ── WAVEFORM BAR ── -->
+  <g filter="url(#greenGlow)" opacity="0.6">
+    <!-- Audio/Signal waveform -->
+    <rect x="60"  y="670" width="4" height="18" fill="#00FF88" rx="2"/>
+    <rect x="68"  y="662" width="4" height="26" fill="#00FF88" rx="2"/>
+    <rect x="76"  y="655" width="4" height="33" fill="#00CCFF" rx="2"/>
+    <rect x="84"  y="649" width="4" height="39" fill="#00CCFF" rx="2"/>
+    <rect x="92"  y="641" width="4" height="47" fill="#00FF88" rx="2"/>
+    <rect x="100" y="650" width="4" height="38" fill="#00FF88" rx="2"/>
+    <rect x="108" y="660" width="4" height="28" fill="#00CCFF" rx="2"/>
+    <rect x="116" y="656" width="4" height="32" fill="#AA00FF" rx="2"/>
+    <rect x="124" y="645" width="4" height="43" fill="#AA00FF" rx="2"/>
+    <rect x="132" y="638" width="4" height="50" fill="#00FF88" rx="2"/>
+    <rect x="140" y="648" width="4" height="40" fill="#00CCFF" rx="2"/>
+    <rect x="148" y="657" width="4" height="31" fill="#00FF88" rx="2"/>
+    <rect x="156" y="662" width="4" height="26" fill="#00FF88" rx="2"/>
+    <rect x="164" y="671" width="4" height="17" fill="#00CCFF" rx="2"/>
+    <rect x="172" y="665" width="4" height="23" fill="#00FF88" rx="2"/>
+    <rect x="180" y="658" width="4" height="30" fill="#00FF88" rx="2"/>
+    <rect x="188" y="652" width="4" height="36" fill="#AA00FF" rx="2"/>
+    <rect x="196" y="644" width="4" height="44" fill="#AA00FF" rx="2"/>
+    <rect x="204" y="653" width="4" height="35" fill="#00FF88" rx="2"/>
+    <rect x="212" y="661" width="4" height="27" fill="#00CCFF" rx="2"/>
+    <rect x="220" y="669" width="4" height="19" fill="#00FF88" rx="2"/>
+    <rect x="228" y="660" width="4" height="28" fill="#00FF88" rx="2"/>
+    <rect x="236" y="651" width="4" height="37" fill="#AA00FF" rx="2"/>
+    <rect x="244" y="643" width="4" height="45" fill="#00CCFF" rx="2"/>
+    <rect x="252" y="652" width="4" height="36" fill="#00FF88" rx="2"/>
+    <rect x="260" y="661" width="4" height="27" fill="#00FF88" rx="2"/>
+    <rect x="268" y="655" width="4" height="33" fill="#00CCFF" rx="2"/>
+    <rect x="276" y="647" width="4" height="41" fill="#AA00FF" rx="2"/>
+    <rect x="284" y="657" width="4" height="31" fill="#00FF88" rx="2"/>
+    <rect x="292" y="664" width="4" height="24" fill="#00CCFF" rx="2"/>
+    <rect x="300" y="671" width="4" height="17" fill="#00FF88" rx="2"/>
+    <rect x="308" y="663" width="4" height="25" fill="#00FF88" rx="2"/>
+    <rect x="316" y="656" width="4" height="32" fill="#AA00FF" rx="2"/>
+    <rect x="324" y="670" width="4" height="18" fill="#00CCFF" rx="2"/>
+  </g>
+
+  <!-- ── TITLE TEXT ── -->
+  <g filter="url(#greenGlow)">
+    <text x="195" y="600" font-family="'Courier New', monospace" font-size="11"
+          fill="#00FF88" text-anchor="middle" letter-spacing="4" opacity="0.8">
+      root@device:~$
+    </text>
+    <text x="195" y="622" font-family="'Courier New', monospace" font-size="8"
+          fill="#00CCFF" text-anchor="middle" letter-spacing="2" opacity="0.6">
+      [  SYSTEM SECURE  ]  [  ENCRYPTED  ]
+    </text>
+  </g>
+
+  <!-- Bottom bar -->
+  <line x1="0" y1="800" x2="390" y2="800" stroke="#00FF88" stroke-width="0.4" opacity="0.2"/>
+  <text x="195" y="820" font-family="'Courier New', monospace" font-size="7.5"
+        fill="#00FF88" text-anchor="middle" opacity="0.35" letter-spacing="2">
+    KERNEL 6.1.8  |  BUILD 2026.06.22
+  </text>
+</svg>

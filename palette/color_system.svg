@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#05000F"/>
+      <stop offset="100%" style="stop-color:#0A0205"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#panelBg)"/>
+  <rect width="800" height="500" fill="none" stroke="#333" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="400" y="38" font-family="'Courier New',monospace" font-size="16"
+        fill="#00CCFF" text-anchor="middle" letter-spacing="6" filter="url(#glow)">
+    TECH × TRAVIS × OMAR  |  COLOR SYSTEM
+  </text>
+  <line x1="40" y1="50" x2="760" y2="50" stroke="#333" stroke-width="0.8"/>
+
+  <!-- ── PRIMARY PALETTE ── -->
+  <text x="40" y="80" font-family="'Courier New',monospace" font-size="9"
+        fill="#666" letter-spacing="3">PRIMARY</text>
+
+  <!-- Swatch 1: Electric Purple -->
+  <rect x="40" y="90" width="90" height="70" rx="8" fill="#7B00FF"/>
+  <text x="85" y="176" font-family="'Courier New',monospace" font-size="8"
+        fill="#CC88FF" text-anchor="middle">#7B00FF</text>
+  <text x="85" y="188" font-family="'Courier New',monospace" font-size="7"
+        fill="#666" text-anchor="middle">ELECTRIC PURPLE</text>
+
+  <!-- Swatch 2: Burnt Orange -->
+  <rect x="145" y="90" width="90" height="70" rx="8" fill="#FF5500"/>
+  <text x="190" y="176" font-family="'Courier New',monospace" font-size="8"
+        fill="#FFAA66" text-anchor="middle">#FF5500</text>
+  <text x="190" y="188" font-family="'Courier New',monospace" font-size="7"
+        fill="#666" text-anchor="middle">BURNT ORANGE</text>
+
+  <!-- Swatch 3: Neon Cyan -->
+  <rect x="250" y="90" width="90" height="70" rx="8" fill="#00CCFF"/>
+  <text x="295" y="176" font-family="'Courier New',monospace" font-size="8"
+        fill="#88EEFF" text-anchor="middle">#00CCFF</text>
+  <text x="295" y="188" font-family="'Courier New',monospace" font-size="7"
+        fill="#666" text-anchor="middle">NEON CYAN</text>
+
+  <!-- Swatch 4: Hot Pink -->
+  <rect x="355" y="90" width="90" height="70" rx="8" fill="#FF0099"/>
+  <text x="400" y="176" font-family="'Courier New',monospace" font-size="8"
+        fill="#FF88CC" text-anchor="middle">#FF0099</text>
+  <text x="400" y="188" font-family="'Courier New',monospace" font-size="7"
+        fill="#666" text-anchor="middle">HOT PINK</text>
+
+  <!-- Swatch 5: Matrix Green -->
+  <rect x="460" y="90" width="90" height="70" rx="8" fill="#00FF88"/>
+  <text x="505" y="176" font-family="'Courier New',monospace" font-size="8"
+        fill="#88FFCC" text-anchor="middle">#00FF88</text>
+  <text x="505" y="188" font-family="'Courier New',monospace" font-size="7"
+        fill="#666" text-anchor="middle">MATRIX GREEN</text>
+
+  <!-- Swatch 6: Warm Amber -->
+  <rect x="565" y="90" width="90" height="70" rx="8" fill="#FFB347"/>
+  <text x="610" y="176" font-family="'Courier New',monospace" font-size="8"
+        fill="#FFDDAA" text-anchor="middle">#FFB347</text>
+  <text x="610" y="188" font-family="'Courier New',monospace" font-size="7"
+        fill="#666" text-anchor="middle">WARM AMBER</text>
+
+  <!-- Swatch 7: Deep Rose -->
+  <rect x="670" y="90" width="90" height="70" rx="8" fill="#CC0066"/>
+  <text x="715" y="176" font-family="'Courier New',monospace" font-size="8"
+        fill="#FF88BB" text-anchor="middle">#CC0066</text>
+  <text x="715" y="188" font-family="'Courier New',monospace" font-size="7"
+        fill="#666" text-anchor="middle">DEEP ROSE</text>
+
+  <line x1="40" y1="205" x2="760" y2="205" stroke="#222" stroke-width="0.8"/>
+
+  <!-- ── BACKGROUND TONES ── -->
+  <text x="40" y="225" font-family="'Courier New',monospace" font-size="9"
+        fill="#666" letter-spacing="3">BACKGROUNDS</text>
+
+  <rect x="40"  y="235" width="75" height="45" rx="6" fill="#04000D" stroke="#333" stroke-width="0.8"/>
+  <text x="77"  y="292" font-family="'Courier New',monospace" font-size="7.5"
+        fill="#555" text-anchor="middle">#04000D</text>
+
+  <rect x="130" y="235" width="75" height="45" rx="6" fill="#0A0018" stroke="#333" stroke-width="0.8"/>
+  <text x="167" y="292" font-family="'Courier New',monospace" font-size="7.5"
+        fill="#555" text-anchor="middle">#0A0018</text>
+
+  <rect x="220" y="235" width="75" height="45" rx="6" fill="#000810" stroke="#333" stroke-width="0.8"/>
+  <text x="257" y="292" font-family="'Courier New',monospace" font-size="7.5"
+        fill="#555" text-anchor="middle">#000810</text>
+
+  <rect x="310" y="235" width="75" height="45" rx="6" fill="#140808" stroke="#333" stroke-width="0.8"/>
+  <text x="347" y="292" font-family="'Courier New',monospace" font-size="7.5"
+        fill="#555" text-anchor="middle">#140808</text>
+
+  <rect x="400" y="235" width="75" height="45" rx="6" fill="#1A0C05" stroke="#333" stroke-width="0.8"/>
+  <text x="437" y="292" font-family="'Courier New',monospace" font-size="7.5"
+        fill="#555" text-anchor="middle">#1A0C05</text>
+
+  <rect x="490" y="235" width="75" height="45" rx="6" fill="#040014" stroke="#333" stroke-width="0.8"/>
+  <text x="527" y="292" font-family="'Courier New',monospace" font-size="7.5"
+        fill="#555" text-anchor="middle">#040014</text>
+
+  <rect x="580" y="235" width="75" height="45" rx="6" fill="#0A0014" stroke="#333" stroke-width="0.8"/>
+  <text x="617" y="292" font-family="'Courier New',monospace" font-size="7.5"
+        fill="#555" text-anchor="middle">#0A0014</text>
+
+  <rect x="670" y="235" width="75" height="45" rx="6" fill="#050000" stroke="#333" stroke-width="0.8"/>
+  <text x="707" y="292" font-family="'Courier New',monospace" font-size="7.5"
+        fill="#555" text-anchor="middle">#050000</text>
+
+  <line x1="40" y1="308" x2="760" y2="308" stroke="#222" stroke-width="0.8"/>
+
+  <!-- ── GRADIENT COMBOS ── -->
+  <text x="40" y="328" font-family="'Courier New',monospace" font-size="9"
+        fill="#666" letter-spacing="3">GRADIENT COMBOS</text>
+
+  <!-- Combo 1: Astro -->
+  <defs>
+    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#04000D"/>
+      <stop offset="100%" style="stop-color:#FF5500"/>
+    </linearGradient>
+    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0A0018"/>
+      <stop offset="100%" style="stop-color:#CC00FF"/>
+    </linearGradient>
+    <linearGradient id="c3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#000810"/>
+      <stop offset="100%" style="stop-color:#00CCFF"/>
+    </linearGradient>
+    <linearGradient id="c4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0A0508"/>
+      <stop offset="100%" style="stop-color:#FF8C00"/>
+    </linearGradient>
+    <linearGradient id="c5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF0099"/>
+      <stop offset="100%" style="stop-color:#7B00FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="40" y="335" width="130" height="40" rx="6" fill="url(#c1)"/>
+  <text x="105" y="386" font-family="'Courier New',monospace" font-size="7.5"
+        fill="#888" text-anchor="middle">ASTRO HACKER</text>
+
+  <rect x="185" y="335" width="130" height="40" rx="6" fill="url(#c2)"/>
+  <text x="250" y="386" font-family="'Courier New',monospace" font-size="7.5"
+        fill="#888" text-anchor="middle">TRAVIS PURPLE</text>
+
+  <rect x="330" y="335" width="130" height="40" rx="6" fill="url(#c3)"/>
+  <text x="395" y="386" font-family="'Courier New',monospace" font-size="7.5"
+        fill="#888" text-anchor="middle">NEON TERMINAL</text>
+
+  <rect x="475" y="335" width="130" height="40" rx="6" fill="url(#c4)"/>
+  <text x="540" y="386" font-family="'Courier New',monospace" font-size="7.5"
+        fill="#888" text-anchor="middle">OMAR LO-FI</text>
+
+  <rect x="620" y="335" width="130" height="40" rx="6" fill="url(#c5)"/>
+  <text x="685" y="386" font-family="'Courier New',monospace" font-size="7.5"
+        fill="#888" text-anchor="middle">CYBERPUNK</text>
+
+  <!-- ── FOOTER ── -->
+  <line x1="40" y1="400" x2="760" y2="400" stroke="#222" stroke-width="0.8"/>
+  <text x="400" y="425" font-family="'Courier New',monospace" font-size="8"
+        fill="#444" text-anchor="middle" letter-spacing="2">
+    TECH × TRAVIS SCOTT × OMAR CURTZ  —  IPHONE AESTHETIC SYSTEM  2026
+  </text>
+
+  <!-- Font stack -->
+  <text x="40" y="450" font-family="'Courier New',monospace" font-size="8"
+        fill="#333" letter-spacing="1">FONTS:  SF Pro Display  /  Courier New  /  Arial Black</text>
+  <text x="40" y="468" font-family="'Courier New',monospace" font-size="8"
+        fill="#333" letter-spacing="1">ICONS:  Widgetsmith  /  Brass  /  Pastel  /  Color Widgets</text>
+  <text x="40" y="486" font-family="'Courier New',monospace" font-size="8"
+        fill="#333" letter-spacing="1">APPS:  Scriptable  /  Widgetkit  /  iPhone Mirroring</text>
+</svg>
